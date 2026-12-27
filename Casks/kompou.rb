@@ -1,10 +1,10 @@
 cask "kompou" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.4.0"
+  version "1.4.1"
 
   on_macos do
-    sha256 "b82874517e05f2cb00de0ff3fa0c1b9e5bb30838401087ecbca748b156e44ebf"
+    sha256 "69af1a8102250a7f7421d5fd373fb886c867544510e59c030430e5552764e99f"
 
     url "https://github.com/cocotone/kompou/releases/download/v#{version}/kompou-#{version}-macos-universal.dmg"
 
@@ -13,8 +13,8 @@ cask "kompou" do
   end
 
   on_linux do
-    sha256 arm64_linux:  "57eee70c197befe6cac273876a12a55232d1a17a19121964fb0044fd0b831c0e",
-           x86_64_linux: "f49db3184e87667612b97a90ddacb76249036b32cb8d3448a8bd628625acde35"
+    sha256 arm64_linux:  "ed51a0c43094bb39a81b4e1427a5c466b9cc474639683f46fd393a0232259898",
+           x86_64_linux: "3067edf46b86e6498cdaa67dba867fbc7c6b766864f6450b6887fe01a0082b2a"
 
     url "https://github.com/cocotone/kompou/releases/download/v#{version}/kompou-#{version}-linux-#{arch}.tar.gz"
 
