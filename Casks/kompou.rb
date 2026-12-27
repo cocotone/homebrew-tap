@@ -27,4 +27,9 @@ cask "kompou" do
     url :url
     strategy :github_latest
   end
+
+  caveats <<~EOS
+    Examples, docs and other bundled files are in:
+      #{staged_path}
+  EOS
 end
